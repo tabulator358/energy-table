@@ -22,13 +22,26 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       <Navigation />
       <main className="container mx-auto px-6 py-16 max-w-4xl">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h1 className="text-5xl font-bold text-gray-900 mb-4">
             Energie Web App
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             Studijní materiál o energii - informace a kvíz
           </p>
+        </div>
+
+        <div className="mb-16">
+          <div className="aspect-video w-full border-2 border-gray-900">
+            <iframe
+              className="w-full h-full"
+              src="https://www.youtube.com/embed/sFDenRSkkZE"
+              title="YouTube video player"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
