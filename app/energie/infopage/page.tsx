@@ -12,7 +12,7 @@ export default function Infopage() {
       <Navigation />
       <main className="container mx-auto px-6 py-12 max-w-6xl">
         <h1 className="text-4xl font-bold text-gray-900 mb-8 text-center">
-          ⚡ Energie Web App - Infopage
+          ⚡ Energie - Infopage
         </h1>
         
         <MotivationSection />

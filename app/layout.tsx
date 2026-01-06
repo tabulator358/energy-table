@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Energie Web App",
+  title: "Tabulator akademie",
   description: "Studijní materiál o energii - informace, hra a kvíz",
 };
 
