@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FaBolt, FaUserCog, FaTable } from "react-icons/fa";
+import { FaBolt, FaUserCog, FaTable, FaChartBar } from "react-icons/fa";
 
 export default function Navigation() {
   const pathname = usePathname();
@@ -11,6 +11,7 @@ export default function Navigation() {
     { href: "/energie", label: "Energie", icon: FaBolt },
     { href: "/poweruser", label: "Power User", icon: FaUserCog },
     { href: "/numbers", label: "Apple Numbers", icon: FaTable },
+    { href: "/socialismus", label: "Socialismus", icon: FaChartBar },
   ];
 
   // Check if current path starts with the nav item href for active state

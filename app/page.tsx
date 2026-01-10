@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
-import { FaBolt, FaUserCog, FaTable } from "react-icons/fa";
+import { FaBolt, FaUserCog, FaTable, FaChartBar } from "react-icons/fa";
 
 export default function Home() {
   const sections = [
@@ -21,6 +21,12 @@ export default function Home() {
       title: "📊 Apple Numbers",
       icon: FaTable,
       description: "Kompletní průvodce tabulkami - funkce, klávesové zkratky, formátování a testovací soubory",
+    },
+    {
+      href: "/socialismus",
+      title: "📊 Měření míry socialismu",
+      icon: FaChartBar,
+      description: "Kvíz k určení vaší míry socialismu",
     },
   ];
 
